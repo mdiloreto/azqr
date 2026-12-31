@@ -1,6 +1,6 @@
 module github.com/Azure/azqr
 
-go 1.19
+go 1.25.0
 
 require (
 	github.com/Azure/azure-sdk-for-go/sdk/azcore v1.9.0
@@ -47,7 +47,7 @@ require (
 	github.com/rs/zerolog v1.31.0
 	github.com/spf13/cobra v1.8.0
 	github.com/xuri/excelize/v2 v2.8.0
-	golang.org/x/text v0.14.0
+	golang.org/x/text v0.39.0
 )
 
 require (
